@@ -6,3 +6,6 @@ all:
 
 clean:
 	rm -f *.class
+
+dirs:
+	mkdir -p server_files client_files
